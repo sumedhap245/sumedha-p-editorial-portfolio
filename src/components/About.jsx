@@ -156,7 +156,7 @@ export default function About() {
             {aboutPortraitUrl ? (
               <img
                 src={aboutPortraitUrl}
-                alt={`${personalInfo.name} — portrait`}
+                alt={`${personalInfo.name} — ${personalInfo.role}, TAP Academy student`}
                 className="h-auto w-full object-contain"
                 style={{ filter: "drop-shadow(0 30px 50px rgba(0,0,0,0.7))" }}
               />
