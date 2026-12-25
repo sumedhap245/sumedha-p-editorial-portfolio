@@ -2,7 +2,7 @@
 
 A cinematic dark-editorial developer portfolio showcasing full-stack web applications, biotechnology research projects, and Python problem solving.
 
-**Live site:** https://sumedha-p-editorial-portfolio.vercel.app/
+**Live site:** https://Sumedha-P-Portfolio.vercel.app/
 
 ## Tech stack
 
